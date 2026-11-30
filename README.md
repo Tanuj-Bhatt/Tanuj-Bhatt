@@ -53,7 +53,7 @@
 <table>
   <tr>
     <td width="50%">
-      <img src="https://github-readme-stats.vercel.app/api?username=Tanuj-Bhatt&show_icons=true&include_all_commits=true&count_private=true&hide_rank=true&theme=github_dark&bg_color=161B22&border_color=30363D&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9&cache_seconds=1800" width="100%" alt="GitHub Stats" />
+      <img src="https://github-readme-stats.vercel.app/api?username=Tanuj-Bhatt&show_icons=true&count_private=true&hide_rank=true&theme=github_dark&bg_color=161B22&border_color=30363D&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" width="100%" alt="GitHub Stats" />
     </td>
     <td width="50%">
       <img src="https://streak-stats.demolab.com/?user=Tanuj-Bhatt&theme=github_dark&background=161B22&border=30363D&ring=58A6FF&fire=58A6FF&currStreakNum=C9D1D9&sideNums=C9D1D9&sideLabels=8B949E&dates=8B949E" width="100%" alt="GitHub Streak" />
