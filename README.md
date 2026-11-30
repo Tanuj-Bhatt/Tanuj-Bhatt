@@ -1,5 +1,4 @@
 # Tanuj Bhatt
-`Senior Software Engineer & Systems Architect` &nbsp;&bull;&nbsp; `10+ Years Experience`
 
 <p>
   <a href="https://linkedin.com/in/tanujbhatt">LinkedIn</a> &nbsp;&bull;&nbsp;
